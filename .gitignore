@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+data/atm_accounts.json
+data/ATM.csv
+data/ATM_Account_Statements/
+.streamlit/secrets.toml
