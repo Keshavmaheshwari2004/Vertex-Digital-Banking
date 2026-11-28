@@ -1,24 +1,85 @@
-# Vertex Digital Banking
+# 🏦 Vertex Digital Banking System
 
-A demo banking application built with Python and Streamlit.
+A Python-based Digital Banking application built using **Streamlit**. This project allows users to create bank accounts, log in, manage their ATM PIN, deposit and withdraw money, and download account statements in Excel format.
 
-## Run locally
+## 🚀 Features
+
+- Create a New Bank Account
+- Customer Login
+- Change ATM PIN
+- Deposit Money
+- Withdraw Money
+- View Transaction History
+- Generate and Download Excel Account Statements
+- Excel statement contains two worksheets:
+  - Account Holder Details
+  - Transaction History
+
+## 🛠️ Technologies Used
+
+- Python
+- Streamlit
+- JSON
+- CSV
+- OpenPyXL
+- Git & GitHub
+
+## 📂 Project Structure
+
+```text
+Vertex-Digital-Banking/
+│
+├── app.py
+├── requirements.txt
+├── README.md
+├── .gitignore
+└── data/
+    └── ATM_Account_Statements/
+```
+
+## 💻 Installation and Run Locally
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/YOUR-USERNAME/Vertex-Digital-Banking.git
+```
+
+**2. Open the project folder**
+
+```bash
+cd Vertex-Digital-Banking
+```
+
+**3. Install dependencies**
 
 ```bash
 pip install -r requirements.txt
+```
+
+**4. Run the application**
+
+```bash
 streamlit run app.py
 ```
 
-## Deploy on Streamlit Community Cloud
+## 📊 Excel Account Statement
 
-1. Upload this project folder to a GitHub repository.
-2. Open https://share.streamlit.io/ and sign in with GitHub.
-3. Select **Create app**, choose the repository and branch, and set the main file to `app.py`.
-4. Select **Deploy**.
+The application generates downloadable Excel account statements (`.xlsx`) using OpenPyXL.
 
-## Important demo and storage notes
+Each statement contains:
+- Account Holder Details
+- Transaction History
 
-- This is a demonstration application, not a real banking service.
-- Do not enter real Aadhaar, PAN, bank credentials, PINs, or money.
-- Streamlit Community Cloud local files may be lost after restarts or redeployments. Use a managed database for persistent account data before relying on it.
-- Do not commit customer data, secrets, or generated account files to GitHub.
+## 🌐 Deployment
+
+This application can be deployed using Streamlit Community Cloud.
+
+## ⚠️ Disclaimer
+
+This project is developed for educational and demonstration purposes only. It is not a production-ready banking application. Do not enter real banking credentials, PINs, or personal financial information.
+
+## 👨‍💻 Developer
+
+**Keshav Maheshwari**
+
